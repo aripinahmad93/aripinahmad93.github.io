@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aripin Ahmad - Portofolio Professional</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --accent-gradient: linear-gradient(135deg, #38bdf8, #818cf8);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #334155;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            display: table;
+            width: 100%;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            display: table-cell;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            vertical-align: middle;
+        }
+
+        .nav-links {
+            display: table-cell;
+            text-align: right;
+            vertical-align: middle;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 40px 0 60px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p.subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            max-width: 650px;
+            margin: 0 auto 25px auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent-gradient);
+            color: #0f172a;
+            font-weight: bold;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(56, 189, 248, 0.3);
+        }
+
+        /* Sections */
+        .section {
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            color: var(--text-primary);
+            margin-bottom: 25px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--accent-color);
+            display: inline-block;
+        }
+
+        /* Grid / Cards layout using table display for print/weasyprint compatibility */
+        .grid-row {
+            display: table;
+            width: 100%;
+            table-layout: fixed;
+            border-spacing: 15px;
+            margin-left: -15px;
+            margin-right: -15px;
+        }
+
+        .card {
+            display: table-cell;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 24px;
+            vertical-align: top;
+        }
+
+        .card h3 {
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .tags {
+            margin-top: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 15px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        /* Skills */
+        .skills-list {
+            list-style: none;
+        }
+
+        .skills-list li {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 12px 18px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav>
+            <div class="logo">Aripin Ahmad</div>
+            <div class="nav-links">
+                <a href="#about">Tentang</a>
+                <a href="#projects">Proyek</a>
+                <a href="#skills">Keahlian</a>
+                <a href="#contact">Kontak</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Halo, Saya Aripin Ahmad 👋</h1>
+            <p class="subtitle">Industrial Design & Web Developer Enthusiast yang berfokus pada solusi desain presisi, pemodelan 3D, dan pengembangan web modern.</p>
+            <a href="#projects" class="cta-btn">Lihat Portofolio</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">Tentang Saya</h2>
+            <p style="color: var(--text-secondary); font-size: 1rem; leading: 1.7;">
+                Memiliki latar belakang yang kuat di bidang rekayasa desain industri serta pengembangan web. Berkelanjutan menggabungkan keahlian analisis teknis, pemodelan 3D, dan teknologi front-end untuk menghadirkan proyek yang tidak hanya fungsional tetapi juga estetis dan efisien.
+            </p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Proyek Unggulan</h2>
+            
+            <div class="grid-row">
+                <div class="card">
+                    <h3>01. Web Application & Dashboard</h3>
+                    <p>Pengembangan antarmuka web interaktif yang responsif dan teroptimasi tinggi dengan fokus pada pengalaman pengguna (UX) yang bersih.</p>
+                    <div class="tags">
+                        <span class="tag">HTML5 / CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>02. Industrial Design & 3D Modeling</h3>
+                    <p>Perancangan komponen teknis dan visualisasi 3D presisi tinggi untuk kebutuhan manufaktur dan dokumentasi teknis.</p>
+                    <div class="tags">
+                        <span class="tag">SolidWorks</span>
+                        <span class="tag">AutoCAD</span>
+                        <span class="tag">3D Rendering</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Keahlian Utama</h2>
+            <ul class="skills-list">
+                <li><strong>Web Development:</strong> HTML5, CSS3, JavaScript, Web Design & Responsive Layout</li>
+                <li><strong>CAD & 3D Software:</strong> SolidWorks, AutoCAD, Cinema 4D, ZBrush</li>
+                <li><strong>Engineering & Technical Drafting:</strong> Mechanical Design, Assembly Drawing, Technical Documentation</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section" style="text-align: center;">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                Saya selalu terbuka untuk kolaborasi, proyek menarik, atau diskusi profesional.
+            </p>
+            <a href="mailto:aripinahmad93@gmail.com" class="cta-btn">Kirim Email</a>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Aripin Ahmad. Dibuat dan di-host melalui GitHub Pages.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
